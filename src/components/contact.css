@@ -1,0 +1,29 @@
+.contact-container {
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+}
+
+.contact-card {
+  width: 420px;
+  background: #3951a7;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px gray;
+  text-align: center;
+}
+
+.contact-card img {
+  width: 150px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+.message-box {
+  margin-top: 20px;
+  padding: 15px;
+  border: 2px solid green;
+  border-radius: 8px;
+  background-color: #92528e;
+}
+
